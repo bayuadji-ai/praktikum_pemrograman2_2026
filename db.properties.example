@@ -1,0 +1,3 @@
+db.url=jdbc:mysql://localhost:3306/inventaris_db?connectTimeout=3000
+db.user=root
+db.password=
